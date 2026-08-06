@@ -94,5 +94,5 @@ La elección del algoritmo depende de la naturaleza de los datos y del objetivo 
 
 # Autor
 
-Fernanda Torok Polito
-Proyecto desarrollado como parte del Bootcamp de Inteligencia Artificial y Ciencia de Datos de Factoría F5 con un enfoque educativo orientado a facilitar el aprendizaje de los algoritmos de clustering.
+- Fernanda Torok Polito
+- Proyecto desarrollado como parte del Bootcamp de Inteligencia Artificial y Ciencia de Datos de Factoría F5 con un enfoque educativo orientado a facilitar el aprendizaje de los algoritmos de clustering.
